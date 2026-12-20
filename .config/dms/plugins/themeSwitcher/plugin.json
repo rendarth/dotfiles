@@ -1,0 +1,21 @@
+{
+  "id": "themeSwitcher",
+  "name": "Theme Switcher",
+  "description": "Filterable visual theme switcher for DMS built-in, dynamic, and custom themes (~/.config/dms/themes) with palette/image previews and IPC toggle.",
+  "version": "1.0.0",
+  "author": "pat",
+  "icon": "palette",
+  "type": "composite",
+  "capabilities": [
+    "daemon"
+  ],
+  "components": {
+    "daemon": "./Widget.qml"
+  },
+  "settings": "./Settings.qml",
+  "requires_dms": ">=2.0.0",
+  "permissions": [
+    "settings_read",
+    "settings_write"
+  ]
+}

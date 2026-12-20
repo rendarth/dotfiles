@@ -1,0 +1,17 @@
+{
+  "id": "dmsSpotlight",
+  "name": "Spotlight",
+  "description": "A Raycast-style command palette for launching apps, switching windows, searching files & clipboard, calculating, converting currencies (via api.frankfurter.dev), web autosuggest (Google/Kagi), and optional AI queries with structured artifacts (mapmap.ai, curl).",
+  "version": "1.7.13",
+  "author": "Max Randhahn (DMS port)",
+  "type": "composite",
+  "capabilities": ["daemon", "dankbar-widget"],
+  "components": {
+    "daemon": "./Daemon.qml",
+    "widget": "./Widget.qml"
+  },
+  "icon": "search",
+  "requires_dms": ">=2.1.0",
+  "dependencies": ["python3"],
+  "permissions": ["settings_read", "settings_write"]
+}

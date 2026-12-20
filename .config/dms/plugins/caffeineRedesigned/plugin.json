@@ -1,0 +1,34 @@
+{
+  "id": "caffeineRedesigned",
+  "name": "Caffeine Redesigned",
+  "description": "Keep your screen awake and prevent system idle sleep with customizable timed presets and quick Control Center integration.",
+  "category": "utilities",
+  "version": "2.0.1",
+  "requires_dms": ">=2.0.0",
+  "author": "JDKamalakar",
+  "icon": "local_cafe",
+  "type": "widget",
+  "component": "./CaffeineWidget.qml",
+  "settings": "./CaffeineSettings.qml",
+  "capabilities": [
+    "control-center",
+    "dankbar-widget"
+  ],
+  "repo": "https://github.com/JDKamalakar/DMS-Caffeine",
+  "compositors": [
+    "any"
+  ],
+  "distro": [
+    "any"
+  ],
+  "dependencies": [
+    "systemd",
+    "python3"
+  ],
+  "screenshot": "https://raw.githubusercontent.com/JDKamalakar/DMS-Caffeine/refs/heads/main/assets/POP-Up_UI.png",
+  "permissions": [
+    "process",
+    "settings_read",
+    "settings_write"
+  ]
+}

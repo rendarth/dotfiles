@@ -1,0 +1,6 @@
+*.bak
+*.bak.*
+*backup*
+.changelog-*
+.firstlaunch
+fish_variables

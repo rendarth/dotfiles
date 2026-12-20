@@ -1,0 +1,48 @@
+# Death Metal Suite v2: Tritonus Bell
+[colors.primary]
+background = '#131826'
+foreground = '#dfd9c8'
+
+[colors.cursor]
+text = '#131826'
+cursor = '#f2ecdc'
+
+[colors.vi_mode_cursor]
+text = '#131826'
+cursor = '#5c92e6'
+
+[colors.search.matches]
+foreground = '#0d1019'
+background = '#9e70cf'
+
+[colors.search.focused_match]
+foreground = '#0d1019'
+background = '#5c92e6'
+
+[colors.footer_bar]
+foreground = '#0d1019'
+background = '#dfd9c8'
+
+[colors.selection]
+text = '#f2ecdc'
+background = '#203661'
+
+[colors.normal]
+black   = '#131826'
+red     = '#bd5366'
+green   = '#76b356'
+yellow  = '#c9b565'
+blue    = '#5c92e6'
+magenta = '#9a6bd4'
+cyan    = '#5aa6a6'
+white   = '#dfd9c8'
+
+[colors.bright]
+black   = '#5c6782'
+red     = '#d66d80'
+green   = '#92cf70'
+yellow  = '#e0cc7e'
+blue    = '#7aaef5'
+magenta = '#b387eb'
+cyan    = '#76bfbf'
+white   = '#f2ecdc'

@@ -1,0 +1,57 @@
+{
+  "dankLauncherKeys": {
+    "enabled": true
+  },
+  "wallarchyDms": {
+    "enabled": false,
+    "categories": "100",
+    "atleast": "2560x1440",
+    "sorting": "toplist",
+    "query": ""
+  },
+  "wallpaperDiscovery": {
+    "enabled": false,
+    "lastWallpaperUsed": "wallhaven.cc",
+    "downloadLocation": "/home/pat/Pictures/Wallpapers/"
+  },
+  "caffeineRedesigned": {
+    "enabled": true,
+    "selectedDuration": "3600"
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "storageMonitor": {
+    "enabled": true
+  },
+  "dankMullvadVpn": {
+    "enabled": false,
+    "showLocation": true
+  },
+  "dankscale": {
+    "enabled": false
+  },
+  "screenshotPlus": {
+    "enabled": true
+  },
+  "mangoWmLayoutManager": {
+    "enabled": true
+  },
+  "omagotchi": {
+    "enabled": true,
+    "roamScreen": "",
+    "roamEnabled": false
+  },
+  "dmsSpotlight": {
+    "enabled": false
+  },
+  "themeSwitcher": {
+    "enabled": true,
+    "closeOnSelect": true
+  },
+  "wallpaperCarousel": {
+    "enabled": true,
+    "wallpaperDirectory": "/home/pat/Pictures/Wallpapers/.all"
+  }
+}
