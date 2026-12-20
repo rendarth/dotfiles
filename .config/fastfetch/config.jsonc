@@ -1,0 +1,97 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/logo.txt",
+    "color": {
+      "1": "33",
+      "2": "93",
+      "3": "32"
+    }
+  },
+  "display": {
+    "color": {
+      "keys": "33",
+      "title": "1"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    {
+      "type": "os",
+      "format": "btw"
+    },
+    "uptime",
+    {
+      "type": "packages",
+      "format": "{pacman} (sys) | {flatpak-all} (flatpak)"
+    },
+    {
+      "type": "shell",
+      "format": "fish"
+    },
+    {
+      "type": "wm",
+      "format": "MangoWM"
+    },
+    {
+      "type": "custom",
+      "key": "Theme",
+      "format": "Tritonus Bell"
+    },
+    {
+      "type": "icons",
+      "format": "Win11-black"
+    },
+    {
+      "type": "font",
+      "format": "JetBrains Mono"
+    },
+    {
+      "type": "cursor",
+      "format": "{theme}"
+    },
+    {
+      "type": "terminal",
+      "format": "{pretty-name}"
+    },
+    {
+      "type": "cpu",
+      "format": "Intel Core Ultra 7 155H @ {freq-max}"
+    },
+    {
+      "type": "gpu",
+      "key": "GPU",
+      "hideType": "integrated",
+      "format": "NVIDIA GeForce RTX 4060"
+    },
+    {
+      "type": "command",
+      "key": "Memory",
+      "text": "awk '/MemTotal/{t=$2} /MemAvailable/{a=$2} END{printf \"%.0f%% Free\", a/t*100}' /proc/meminfo"
+    },
+    {
+      "type": "command",
+      "key": "/",
+      "text": "df -P / | awk 'NR==2{printf \"%.0f%% Free\", 100-$5}'"
+    },
+    {
+      "type": "command",
+      "key": "/home",
+      "text": "df -P /home | awk 'NR==2{printf \"%.0f%% Free\", 100-$5}'"
+    },
+    {
+      "type": "command",
+      "key": "enterprise",
+      "text": "df -P /mnt/enterprise | awk 'NR==2{printf \"%.0f%% Free\", 100-$5}'"
+    },
+    {
+      "type": "command",
+      "key": "rocinante",
+      "text": "df -P /mnt/rocinante | awk 'NR==2{printf \"%.0f%% Free\", 100-$5}'"
+    },
+    "break",
+    "colors"
+  ]
+}

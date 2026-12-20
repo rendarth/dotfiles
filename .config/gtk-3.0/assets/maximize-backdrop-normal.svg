@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 50 50"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>Qt SVG Document</title>
+<desc>Generated with Qt</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="none" transform="matrix(2.27273,0,0,2.27273,-68.1804,-0.00146302)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+opacity="0" >
+<rect x="29.9994" y="0.00064373" width="22" height="22"/>
+</g>
+
+<g fill="#000000" fill-opacity="1" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+opacity="0.3" >
+<image x="8" y="8" width="34" height="34" preserveAspectRatio="none" image-rendering="optimizeQuality" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAiCAYAAAA6RwvCAAAACW9GRnMAAAAIAAAACAD+oL6rAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAB40lEQVRYhe2WMUsDQRCF33h3FnbCLaS0ELEWtVNbK8EiWIithRDQTrD2F4iN2FqIhWBj2lhapNRK/AGzRRoVzcWRjXchWS7J5dycFr5qj71lv92ZebPAv3pFyaDRaEw3m80TAMsAJjBYLQC1Vqt1UCqVXuBAfjKIIbZHWDvn+/4rgH0XIN0nNzcxkkRkwQWEDTIsHGkgVVcgftY9AdyaCMYAJkfulFInRYOQiLwrpbaIqA3jWpnDQUSbzHwpIkHRIFIkzCCQKoCbomAGgXyEYVguCmZgjhBRYTDdIKYkO4pLdCiM1vrUNUjNmrvr2rAvDIAdpz5iGpjv+6/Gto1j2mZlYESkrLW+ArDRNfWM35CITDLzOTO/MfMDMy/ir0hrvRRDGbizPAnceY/8RMz8CGA++RaR67R2ICITzHxIROtEVI+i6Ch5z2TtNcM006e0e2CYuUJEx2YsIiue500B2M3V+vvoIqPPrFq/rSUDJyBhGO5lMT0i8qxfPKcg5MCBXYUGWWAABGOtGttnUkyvM23t+aSUmnV6IxnbQd+DOwfJAJMqVz6C2KwqpkRNdWitEeeEHY7xgvC3Y7bNKo9cVs16jmWf4wCp51h27zw0URQdxb3D2LbtoGk3cR8EgcmpfyFNX+ga/aj9f4T4AAAAAElFTkSuQmCC" />
+</g>
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="Noto Sans" font-size="10" font-weight="400" font-style="normal" 
+>
+</g>
+</g>
+</svg>
