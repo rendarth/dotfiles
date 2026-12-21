@@ -28,3 +28,7 @@ output_path = "~/.cache/matugen-raw/gtk3.css"
 [templates.gtk4]
 input_path = "~/.config/matugen/templates/gtk.css"
 output_path = "~/.cache/matugen-raw/gtk4.css"
+
+[templates.spotify]
+input_path = "~/.config/matugen/templates/spotify.css"
+output_path = "~/.config/spicetify/matugen-colors.css"
