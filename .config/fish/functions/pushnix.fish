@@ -1,0 +1,1 @@
+/nix/store/adkmgcccwfcgnc173rpfmrl5lqjc3yvz-home-manager-files/.config/fish/functions/pushnix.fish
