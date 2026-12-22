@@ -1,1 +1,1 @@
-/nix/store/adkmgcccwfcgnc173rpfmrl5lqjc3yvz-home-manager-files/.config/fish/functions/_push_repo.fish
+/nix/store/w8dvyljhwhsbc52jh8yn7wmi9ds96r5x-home-manager-files/.config/fish/functions/_push_repo.fish
