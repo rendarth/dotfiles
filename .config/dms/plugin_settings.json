@@ -16,7 +16,7 @@
   },
   "caffeineRedesigned": {
     "enabled": true,
-    "selectedDuration": "3600"
+    "selectedDuration": "infinity"
   },
   "calculator": {
     "enabled": true,
@@ -53,5 +53,19 @@
   "wallpaperCarousel": {
     "enabled": true,
     "wallpaperDirectory": "/home/pat/Pictures/Wallpapers/.all"
+  },
+  "nixPackageRunner": {
+    "enabled": true,
+    "runSourceMode": "latest_unstable",
+    "terminal": "alacritty"
+  },
+  "nixMonitor": {
+    "enabled": true
+  },
+  "screenRecorder": {
+    "enabled": true
+  },
+  "dankKDEConnect": {
+    "enabled": false
   }
 }

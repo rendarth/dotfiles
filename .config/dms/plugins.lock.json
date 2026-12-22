@@ -9,40 +9,17 @@
       "repo": "https://github.com/rochacbruno/DankCalculator",
       "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
-    "dankKDEConnect": {
-      "repo": "https://github.com/duxlabs-dev/dux-plugins",
-      "path": "DankKDEConnect",
-      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
-    },
-    "dankLauncherKeys": {
-      "repo": "https://github.com/AvengeMedia/dms-plugins",
-      "path": "DankLauncherKeys",
-      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
-    },
     "mangoWmLayoutManager": {
       "repo": "https://github.com/omarluq/DMSMangoWCLayoutManager",
       "commit": "519cc7322e9df33303f49d9f0ad36d3e3fccec35"
     },
-    "screenRecorder": {
-      "repo": "https://github.com/arqueon/dms-screen-recorder",
-      "commit": "2778a261045b317df3f8b0f133ddea039e9d714a"
+    "nixMonitor": {
+      "repo": "https://github.com/antonjah/nix-monitor",
+      "commit": "ef3db9d5a525ddf41355e8c456b40d56480a6626"
     },
-    "screenshotPlus": {
-      "repo": "https://github.com/pcmid/dms-screenshot-plus",
-      "commit": "77ea9acef1d2104017c7a9d59cc5708e7b7ef8e2"
-    },
-    "storageMonitor": {
-      "repo": "https://github.com/YoungJurry/dms-storage-monitor",
-      "commit": "80ab9b889fc6520ffb9d363b75053c5345f2deb3"
-    },
-    "wallpaperCarousel": {
-      "repo": "https://github.com/motor-dev/wallpaperCarousel",
-      "commit": "0ed803b40736359d3b32aa9cd3aaf342b3695759"
-    },
-    "wallpaperDiscovery": {
-      "repo": "https://github.com/lucyfire/dms-plugins",
-      "path": "wallpaperDiscovery",
-      "commit": "bd6303a215db88360294e792533b3cba99a29270"
+    "nixPackageRunner": {
+      "repo": "https://github.com/iahccc/NixPackageRunner",
+      "commit": "77deeb702e77c5eae61f1fcf011bf9e42f3d51b1"
     }
   }
 }

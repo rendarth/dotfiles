@@ -1,6 +1,6 @@
 {
-  "currentThemeName": "custom",
-  "currentThemeCategory": "registry",
+  "currentThemeName": "dynamic",
+  "currentThemeCategory": "dynamic",
   "customThemeFile": "/home/pat/.config/dms/themes/solarizedOsakaNight/theme.json",
   "widgetBackgroundColor": "s",
   "niriLayoutBorderSize": 2,
@@ -141,15 +141,6 @@
       "small": true,
       "col": 4,
       "row": 8
-    },
-    {
-      "id": "runningApps",
-      "enabled": true,
-      "w": 4,
-      "h": 1,
-      "small": true,
-      "col": 0,
-      "row": 7
     },
     {
       "id": "plugin_dankscale",
@@ -394,7 +385,8 @@
           "enabled": false
         }
       ],
-      "islandSatelliteGap": 8
+      "islandSatelliteGap": 8,
+      "island": true
     },
     {
       "id": "dot1794156407238",
@@ -674,7 +666,7 @@
     "mango"
   ],
   "matugenSpec": "dms",
-  "matugenScheme": "scheme-tonal-spot",
+  "matugenScheme": "scheme-vibrant",
   "matugenSourceMode": "dominant",
   "blurBorderEnabled": true,
   "blurEnabled": true,
@@ -684,7 +676,7 @@
   "connectedFrameBarStyleBackups": {},
   "frameEnabled": false,
   "widgetColorMode": "default",
-  "fontFamily": "JetBrainsMono Nerd Font Mono",
+  "fontFamily": "sans-serif",
   "fontWeight": 300,
   "fontScale": 0.94,
   "springBounce": 0,
@@ -938,7 +930,7 @@
     }
   },
   "generateThemeAtStartup": false,
-  "monoFontFamily": "JetBrainsMono Nerd Font Mono",
-  "displayFontFamily": "JetBrainsMono Nerd Font Propo",
+  "monoFontFamily": "monospace",
+  "displayFontFamily": "sans-serif",
   "matugenTemplateNiri": false
 }
