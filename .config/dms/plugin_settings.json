@@ -55,12 +55,12 @@
     "wallpaperDirectory": "/home/pat/Pictures/Wallpapers/.all"
   },
   "nixPackageRunner": {
-    "enabled": true,
+    "enabled": false,
     "runSourceMode": "latest_unstable",
     "terminal": "alacritty"
   },
   "nixMonitor": {
-    "enabled": true
+    "enabled": false
   },
   "screenRecorder": {
     "enabled": true
