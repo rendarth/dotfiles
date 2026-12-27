@@ -286,7 +286,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 2,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -467,7 +467,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 2,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -585,7 +585,7 @@
   },
   "barInsetPaddingShared": 4,
   "barInsetPaddingSyncAll": true,
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 19,
   "dockConfigs": [
     {
@@ -612,10 +612,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -932,5 +934,8 @@
   "generateThemeAtStartup": false,
   "monoFontFamily": "monospace",
   "displayFontFamily": "sans-serif",
-  "matugenTemplateNiri": false
+  "matugenTemplateNiri": false,
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "reduceMotion": false
 }

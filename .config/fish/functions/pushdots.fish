@@ -1,1 +1,1 @@
-/nix/store/absi9l8h59isjhmmxfy4q8hmyrxib8vx-home-manager-files/.config/fish/functions/pushdots.fish
+/nix/store/4ykxgyhc4llg1av4wyr8ng602r996szq-home-manager-files/.config/fish/functions/pushdots.fish
