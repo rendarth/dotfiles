@@ -1,0 +1,1 @@
+/nix/store/825vvnf305xm9sygcj73p5vjjymdsxfh-home-manager-files/.config/fish/functions/risa-agy.fish
