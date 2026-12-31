@@ -16,7 +16,7 @@
   },
   "caffeineRedesigned": {
     "enabled": true,
-    "selectedDuration": "infinity"
+    "selectedDuration": "7200"
   },
   "calculator": {
     "enabled": true,

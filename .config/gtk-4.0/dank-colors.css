@@ -12,28 +12,28 @@
 @define-color destructive_fg_color #490006;
 @define-color error_bg_color #ff716c;
 @define-color error_fg_color #490006;
-@define-color accent_color #7aafff;
-@define-color accent_fg_color #002e5d;
-@define-color accent_bg_color #7aafff;
+@define-color accent_color #60c6ff;
+@define-color accent_fg_color #003d57;
+@define-color accent_bg_color #60c6ff;
 /* Bare surface is near black in dark schemes; containers keep Adwaita's view < window < sidebar order */
-@define-color window_bg_color #171a1e;
-@define-color window_fg_color #e5e5ea;
-@define-color view_bg_color #111317;
-@define-color view_fg_color #e5e5ea;
-@define-color headerbar_bg_color #171a1e;
-@define-color headerbar_fg_color #e5e5ea;
-@define-color sidebar_bg_color #1d2025;
-@define-color sidebar_fg_color #e5e5ea;
-@define-color secondary_sidebar_bg_color #171a1e;
-@define-color secondary_sidebar_fg_color #e5e5ea;
-@define-color card_bg_color #1d2025;
-@define-color card_fg_color #e5e5ea;
-@define-color overview_bg_color #1d2025;
-@define-color overview_fg_color #e5e5ea;
-@define-color popover_bg_color #1d2025;
-@define-color popover_fg_color #e5e5ea;
-@define-color dialog_bg_color #171a1e;
-@define-color dialog_fg_color #e5e5ea;
+@define-color window_bg_color #161a1d;
+@define-color window_fg_color #f7f9fd;
+@define-color view_bg_color #101417;
+@define-color view_fg_color #f7f9fd;
+@define-color headerbar_bg_color #161a1d;
+@define-color headerbar_fg_color #f7f9fd;
+@define-color sidebar_bg_color #1c2024;
+@define-color sidebar_fg_color #f7f9fd;
+@define-color secondary_sidebar_bg_color #161a1d;
+@define-color secondary_sidebar_fg_color #f7f9fd;
+@define-color card_bg_color #1c2024;
+@define-color card_fg_color #f7f9fd;
+@define-color overview_bg_color #1c2024;
+@define-color overview_fg_color #f7f9fd;
+@define-color popover_bg_color #1c2024;
+@define-color popover_fg_color #f7f9fd;
+@define-color dialog_bg_color #161a1d;
+@define-color dialog_fg_color #f7f9fd;
 
 /* Without these, windows flash white on unfocus */
 @define-color headerbar_backdrop_color @window_bg_color;
@@ -49,8 +49,8 @@
 .navigation-sidebar row:selected,
 .navigation-sidebar child:selected,
 .navigation-sidebar flowboxchild:selected {
-  background-color: #0e45a6;
-  color: #cbd7ff;
+  background-color: #00639a;
+  color: #f4f8ff;
 }
 
 /* END DMS OVERRIDE */
